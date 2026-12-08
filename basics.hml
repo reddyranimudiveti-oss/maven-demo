@@ -1,0 +1,100 @@
+<html>
+    <head>
+        <title>my project</title>
+    </head>
+    <body style="background-color:yellow">
+        <form>
+            <label>employee id</label>
+            <input type="text" id="eid"/><br/>
+            <label>employee name</label>
+            <input type="text" id="ename"/><br/>
+            <lable>number</lable>
+            <input type="number" id="enumber"/> <br/>     
+        <lable>gender</lable>
+        <input type="radio" id="rdmale" value="male" name="g"/>
+        <lable for="rdmale">male</lable>
+        <input type="radio" id="rdfemale" value="female" name="g"/>
+        <lable for="rdmale">female</lable>
+        <input type="radio" id="rdothers" value="others" name="g"/>
+        <lable for="rdothers">others</lable></br>
+        <lable>cource</lable>
+        <input type="checkbox" id="ckpython" value="python"/>
+        <lable for="ckpython">python</lable>
+         <input type="checkbox" id="ckjava" value="java"/>
+        <lable for="ckjava">java</lable>
+         <input type="checkbox" id="ckwebtech" value="web technologes"/>
+        <lable for="ckwebtech">python</lable></br>
+        <lable>states</lable>
+        <select id="ddlselect">
+            <option>--select--</option>
+            <option value="andhra pradesh">andhra pradesh</option>
+            <option value="karnataka">karnataka</option>
+            <option value="kerala">kerala</option>
+            <option value="telangana">telangana</option>
+        </select><br/>
+        <input type="submit" id="btnsubmit" name="btnsubmit" style="background-color:red;color:white"/></br>
+        <input type="button" id="btnbutton" name="btnbutton" value="Button"/><br/>
+        <table border="1" cell spacing="0">
+            <tr>
+                <th>pid</th>
+                <th>name</th>
+                <th>age</th>
+            </tr>
+            <tr>
+                <td>101</td>
+                <td>rani</td>
+                <td>22</td>
+            </tr>
+            <tr>
+                <td>102</td>
+                <td>prasanna</td>
+                <td>34</td>
+            </tr>
+        </table>
+         <table border="1" cell spacing="0">
+            <tr>
+                <th rowspan="2">name</th>
+                <th colspan="2">salary</th>          
+              </tr>
+            <tr>
+                <th>bonus</th>
+                <th>basic</th>
+            </tr>
+            <tr>
+                <td>rani</td>
+                <td>40000</td>
+                <td>4000</td>
+            </tr>
+            <tr>
+                <td>prasanna</td>
+                <td>400</td>
+                <td>4000</td>
+            </tr>
+        </table>
+        <table>
+            <tr>
+                <td>
+                    <lable for="tbemail">email</lable>        
+                </td>
+                <td>
+                    <input type="mail" id="tbemail"/>
+                </td>
+            </tr>
+            tr>
+                <td>
+                    <lable>password</lable>        
+                </td>
+                <td>
+                    <input type="password" id="tbpassword"/>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <input type="submit" id="btnsubmit" value="login"/>
+                
+                </td>
+            </tr>
+        </table>
+        </form>
+    </body>
+</html>

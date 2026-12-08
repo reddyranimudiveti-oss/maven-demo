@@ -1,0 +1,26 @@
+.a
+{
+    background-color: green;
+}
+.b{
+    background-color: yellow;
+}
+#tbage,#tbemail
+{
+    background-color: aqua;
+}
+select{
+    background-color: blue;
+    color: yellow;
+}
+#tbbg
+{
+    color: maroon;
+    background-color: blue;
+}
+input[id="btnsubmit"]{
+    background-color: orange;
+}
+.d{
+    background-color: blue;
+}
